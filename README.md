@@ -1,43 +1,62 @@
-<h1 align="center">Hi 👋, I'm Harshit</h1>
-<h3 align="center">A passionate DevOps and Cloud enthusiast from India</h3>
+# Hey, I'm Harshit.
 
-- 🌱 I’m currently learning **Kubernetes**
+**DevOps Engineer · Cloud Native · Open Source**
 
-- 🗣️ Ask me about **Cloud & DevOps**
+Building reliable infrastructure, automating software delivery, and exploring distributed systems.
 
-- 💎 How to reach me: <a href="mailto:harshitghagre183@gmail.com">📧 Contact Me</a>
+<a href="https://www.linkedin.com/in/harshit-ghagre/"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/LinkedIn.svg" alt="LinkedIn" width="36" height="36" /></a>&nbsp;
+<a href="mailto:harshitghagre183@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" alt="Email" width="36" height="36" /></a>
 
-- 📄 Know about my experiences: [Resume](https://www.dropbox.com/scl/fi/9xnmex80mxhmb7v08q9i0/Harshit-Ghagre-DevOps-updated.pdf?rlkey=a5iy7egjct1xhlsn1ywn1d1qs&st=zyoak4wq&dl=0)
+## About
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/harshitghagre" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="harshitghagre" height="30" width="40" /></a>
-<a href="https://www.linkedin.com/in/harshitghagre" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="harshitghagre" height="30" width="40" /></a>
-<a href="https://hashnode.com/@harshitghagre" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hashnode.svg" alt="@harshitghagre" height="30" width="40" /></a>
-</p>
+- DevOps Engineer at Pinnacle Teleservices.
+- LFX Mentee '26 at The Linux Foundation.
+- Interested in SRE, platform engineering and distributed systems.
+- GATE CSE 2025 AIR 1605.
 
-<h3 align="center">Languages and Tools:</h3>
-<p align="center">
-  <a href="https://aws.amazon.com" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" width="40" height="40"/></a>
-  <a href="https://www.docker.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="Docker" width="40" height="40"/></a>
-  <a href="https://git-scm.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" height="40"/></a>
-  <a href="https://www.linux.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="40" height="40"/></a>
-  <a href="https://www.jenkins.io" target="_blank"><img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="40" height="40"/></a>
-</p>
+## Featured Work
 
-<h3 align="center">GitHub Stats:</h3>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshitghagre&layout=compact" alt="Top Languages" />
-</p>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=harshitghagre&show_icons=true" alt="GitHub Stats" />
-</p>
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=harshitghagre" alt="GitHub Streak Stats" />
-</p>
+**[PipeCD Plugin for Headlamp](https://github.com/headlamp-k8s/plugins/releases/tag/pipecd-0.1.0-alpha)**
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=harshitghagre&label=Profile%20Views&color=blue&style=plastic" alt="Profile Views" />
-</p>
+Developed as part of LFX Mentorship 2026, bringing PipeCD application and deployment management into Headlamp's Kubernetes interface.
 
+[![Release v0.1.0-alpha](https://img.shields.io/badge/Release-v0.1.0--alpha-2ea44f?style=flat-square)](https://github.com/headlamp-k8s/plugins/releases/tag/pipecd-0.1.0-alpha)
 
+## Tech Stack
+
+**Cloud & Infrastructure**
+
+![AWS and Linux](https://skillicons.dev/icons?i=aws,linux&theme=dark)
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/digitalocean/digitalocean-original.svg" alt="DigitalOcean" title="DigitalOcean" width="48" height="48" />
+![Nutanix](https://img.shields.io/badge/Nutanix-024DA1?style=flat-square&logo=nutanix&logoColor=white)
+
+**Containers & Orchestration**
+
+![Docker and Kubernetes](https://skillicons.dev/icons?i=docker,kubernetes&theme=dark)
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/k3s/k3s-original.svg" alt="K3s" title="K3s" width="48" height="48" />
+
+**CI/CD & Infrastructure as Code**
+
+![Jenkins, GitHub Actions, GitLab, Terraform, Ansible](https://skillicons.dev/icons?i=jenkins,githubactions,gitlab,terraform,ansible&theme=dark)
+
+**Observability & Networking**
+
+![Prometheus, Grafana, NGINX](https://skillicons.dev/icons?i=prometheus,grafana,nginx&theme=dark)
+![Loki](https://img.shields.io/badge/Loki-F46800?style=flat-square&logo=grafana&logoColor=white)
+![HAProxy](https://img.shields.io/badge/HAProxy-006BB6?style=flat-square&logo=haproxy&logoColor=white)
+
+**Databases & Messaging**
+
+![PostgreSQL, Redis, Kafka, MongoDB](https://skillicons.dev/icons?i=postgres,redis,kafka,mongodb&theme=dark)
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/clickhouse/clickhouse-original.svg" alt="ClickHouse" title="ClickHouse" width="48" height="48" />
+
+**Automation**
+
+![Bash and Python](https://skillicons.dev/icons?i=bash,py&theme=dark)
+
+## Currently Exploring
+
+- Infrastructure reliability and high availability.
+- Cloud-native continuous delivery.
+- Kubernetes internals and platform engineering.
+- Distributed observability systems.
